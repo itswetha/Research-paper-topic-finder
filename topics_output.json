@@ -1,0 +1,23 @@
+[
+  {
+    "topic_id": 1,
+    "keywords": ["model", "models", "learning", "et", "neural"],
+    "summary": "Aims to control model disagreement — the extent to which two machine learning models disagree in their predictions. We develop a simple general technique for proving bounds on independent model disagreement based on anchoring to the average of two models within the analysis. We then apply this technique to prove disagreement bounds for four commonly used machine learning algorithms. We show that all of our results generalize to multi-dimensional regression with any strongly convex loss.",
+    "papers": ["2602.23360v1.pdf"]
+  },
+  {
+    "topic_id": 2,
+    "keywords": ["learning", "data", "trigger", "machine", "model"],
+    "summary": "Machine Learning Algorithms: A Review. International Research Journal of Engineering and Technology (IRJET) Volume: 06 Issue: 02 | Feb 2019. p-ISSN: 2395-0072. Impact Factor value: 7.211. Author: Darpan Pandey, Kamal Niwaria, Bharti Chourasia. Publisher: RKDFIST (Bhopal).",
+    "papers": [
+      "IRJET_Machine_Learning_Algorithms_A_Revi.pdf",
+      "2602.23281v1.pdf"
+    ]
+  },
+  {
+    "topic_id": 3,
+    "keywords": ["training", "latent", "model", "space", "molecules"],
+    "summary": "Generative machine learning models can potentially provide direct access to novel and relevant portions of the full chemical space. However, training of these models generally requires a large amount of data, often precluding the use of expensive high-level ab initio simulations. We show that a semi-supervised chemically-inspired training-by-proxy of generative variational autoencoders can reduce the cost of building a training set from multireference simulations by two orders of magnitude.",
+    "papers": ["2602.23230v1.pdf"]
+  }
+]

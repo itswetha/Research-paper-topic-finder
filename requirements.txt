@@ -1,0 +1,6 @@
+pymupdf
+nltk
+sentence-transformers
+transformers
+scikit-learn
+torch
